@@ -1,17 +1,18 @@
 
 .big-text {
-    font-weight : bold;
-    font-size: 1.2rem;
+ 
+    font-size: 0.9rem;
     font-family: 'Outfit', sans-serif;
     font-weight:700;
-    margin: 10px 0;
+    margin: 10px 15px;
+    color:hsl(218, 44%, 22%);
 }
 
 .small-text{
-    font-size:0.78rem;
+    font-size:0.66rem;
     color:gray;
-    font-family: 'Gill Sans';
-    margin: 10px 10px;
+    font-family: 'Outfit', sans-serif;
+    margin: 0 10px 15px 15px;
     font-weight:400;
 }
 
@@ -27,21 +28,21 @@ body{
     flex-direction:column;
     align-items : center;
     text-align: center;
-    border-radius : 20px;
-    width:240px;
-    height:380px;
+    border-radius : 15px;
+    width:195px;
+    height:310px;
     background-color:  white;
-    padding:20px;
+    padding:10px;
     
 }
 
 .qr{
     width: 100%;
     aspect-ratio: 1/1;
-    border-radius: 15px;
+    border-radius: 8px;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 420px) {
   
     body{
         height:auto;
@@ -50,29 +51,28 @@ body{
     
     .big-text {
         font-size: 1.6rem;
-        margin: 15px 0;
+        max-width: 85%;
+        margin: 5vw 5vw 7vw 7vw;
     }
 
     .small-text{
-        font-size:1.0rem;
-        margin: 10px 21px;
+        font-size: 1.15rem;
+        max-width: 85%;
+        margin: 0 5vw 7vw 7vw;
     }
 
 
     .card{
-        width: 90%;
+        width: 95%;
         height:auto;
-        max-width:360px;
-        aspect-ratio: 4/5;
+        aspect-ratio: 2/3;
         box-sizing: border-box;
         padding: auto 20px;
     }
 
-    .card h3{
-        width:100%;
-    }
-    .card h5 {
-        padding: 0 16px;
+    .qr{
+        width:95%;
+        margin: 7px 0 0 0;
     }
 
 }
